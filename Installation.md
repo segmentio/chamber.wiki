@@ -22,7 +22,7 @@ yum install -y chamber
 
 # Linux binaries
 
-(Our Github release page)[https://github.com/segmentio/chamber/releases] has binaries.
+[Our Github release page](https://github.com/segmentio/chamber/releases) has binaries.
 
 ```
 curl -LOs https://github.com/segmentio/chamber/releases/download/${version}/chamber-${version}-linux-amd64
@@ -30,7 +30,7 @@ curl -LOs https://github.com/segmentio/chamber/releases/download/${version}/cham
 
 # macOS binaries
 
-(Our Github release page)[https://github.com/segmentio/chamber/releases] has binaries.
+[Our Github release page](https://github.com/segmentio/chamber/releases) has binaries.
 
 ```
 curl -LOs https://github.com/segmentio/chamber/releases/download/${version}/chamber-${version}-darwin-amd64
