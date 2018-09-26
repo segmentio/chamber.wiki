@@ -35,3 +35,7 @@ curl -LOs https://github.com/segmentio/chamber/releases/download/${version}/cham
 ```
 curl -LOs https://github.com/segmentio/chamber/releases/download/${version}/chamber-${version}-darwin-amd64
 ```
+
+# Advanced: `go get`
+
+If you have a reasonable `go` development environment set up, you should be able to install using `go get -u github.com/segmentio/chamber`.
