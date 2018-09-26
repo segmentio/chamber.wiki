@@ -38,4 +38,4 @@ curl -LOs https://github.com/segmentio/chamber/releases/download/${version}/cham
 
 # Advanced: `go get`
 
-If you have a reasonable `go` development environment set up, you should be able to install using `go get -u github.com/segmentio/chamber`.
+If you have a reasonable `go` development environment set up, you should be able to install using `go get -u github.com/segmentio/chamber`. We support `go get` on all currently stable releases of Go.
