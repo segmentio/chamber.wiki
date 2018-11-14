@@ -7,7 +7,7 @@ cat > rough-changelog <<EOF
 
 repo_url="https://github.com/segmentio/chamber"
 commit_url_base="${repo_url}/commit/"
-prev=v2.2.0
+prev=$(git tag -l --sort=-v:refname | head -1)
 current=master
 excludes=(
   ":(exclude)README.md" \
@@ -19,6 +19,10 @@ excludes=(
   ":(exclude).circleci" \
   ":(exclude).gitignore" \
 )
+
+current_sha=$(git log --pretty=format:%h | head -1)
+
+echo "# ${current_sha} vs ${prev}\n\n"
 
 git log --pretty=format:"## [[%h](${commit_url_base}/%H)] %s (%an)%n%n%b%n"   "${prev}..${current}" -- \
   . \
