@@ -1,5 +1,7 @@
 # Anti-scope
 
+What chamber will never be and never do.
+
 ## Chamber is *not* a general-purpose environment variable transformation engine
 
 [label:invalid-do-it-with-sh](https://github.com/segmentio/chamber/labels/invalid-do-it-with-sh)
