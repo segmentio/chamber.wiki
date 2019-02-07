@@ -1,3 +1,16 @@
+# From a Docker image
+
+```
+FROM segment/chamber:2 AS chamber
+FROM scratch
+
+COPY --from=chamber /chamber /bin/chamber
+
+COPY ./myapp /bin/myapp
+
+ENTRYPOINT ["/bin/chamber", "exec", "myapp", "--", "/bin/myapp"]
+```
+
 # Debian/Ubuntu from packagecloud.io
 
 We publish `apt-get install`able .debs on packagecloud.io.
