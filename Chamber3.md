@@ -6,3 +6,6 @@
 
 # Better guarantees
 - Support case sensitivity?
+
+# Output format
+- [There's a use case for limited transforms of keys](https://github.com/segmentio/chamber/issues/117#issuecomment-416729878). Given that Chamber is often used as the entrypoint to Docker containers, and that in those containers having a shell or other transforming utilities might be undesirable, it seems reasonable to allow some basic transforms, namely Upper/Lower, or even a regex-based find/replace.
