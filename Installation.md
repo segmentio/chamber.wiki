@@ -42,7 +42,7 @@ If you have a reasonable `go` development environment set up, you should be able
 
 # Unofficial Alpine packages
 
-[Cloud Posse host an Alpine repo that includes chamber, where you can find more detailed instructions](https://github.com/cloudposse/packages). TLDR for a Dockerfile:
+[Cloud Posse host an Alpine repo that includes chamber, where you can find more detailed instructions](https://github.com/cloudposse/packages).
 
 # Unofficial Homebrew formula
 
