@@ -38,11 +38,15 @@ For **arm64**-based CPU:
 curl -LOs https://github.com/segmentio/chamber/releases/download/${version}/chamber-${version}-darwin-arm64
 ```
 
-If you have a reasonable `go` development environment set up, you should be able to install using `go get -u github.com/segmentio/chamber`. We support `go get` on all currently stable releases of Go.
-
 # Unofficial Alpine packages
 
-[Cloud Posse host an Alpine repo that includes chamber, where you can find more detailed instructions](https://github.com/cloudposse/packages).
+[Cloud Posse host an Alpine repo that includes chamber, where you can find more detailed instructions](https://github.com/cloudposse/packages). TLDR for Dockerfile
+
+```
+ADD https://apk.cloudposse.com/ops@cloudposse.com.rsa.pub /etc/apk/keys/
+RUN echo "@cloudposse https://apk.cloudposse.com/3.8/vendor" >> /etc/apk/repositories
+RUN apk add chamber
+```
 
 # Unofficial Homebrew formula
 
@@ -54,8 +58,4 @@ brew install chamber
 
 # Advanced: `go get`
 
-```
-ADD https://apk.cloudposse.com/ops@cloudposse.com.rsa.pub /etc/apk/keys/
-RUN echo "@cloudposse https://apk.cloudposse.com/3.8/vendor" >> /etc/apk/repositories
-RUN apk add chamber
-```
+If you have a reasonable `go` development environment set up, you should be able to install using `go get -u github.com/segmentio/chamber`. We support `go get` on all currently stable releases of Go.
