@@ -40,13 +40,7 @@ curl -LOs https://github.com/segmentio/chamber/releases/download/${version}/cham
 
 # Unofficial Alpine packages
 
-[Cloud Posse host an Alpine repo that includes chamber, where you can find more detailed instructions](https://github.com/cloudposse/packages). TLDR for Dockerfile:
-
-```
-ADD https://apk.cloudposse.com/ops@cloudposse.com.rsa.pub /etc/apk/keys/
-RUN echo "@cloudposse https://apk.cloudposse.com/3.8/vendor" >> /etc/apk/repositories
-RUN apk add chamber
-```
+[Cloud Posse host an Alpine repo that includes chamber, where you can find more detailed instructions](https://github.com/cloudposse/packages).
 
 # Unofficial Homebrew formula
 
