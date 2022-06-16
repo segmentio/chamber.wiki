@@ -52,4 +52,4 @@ brew install chamber
 
 # Advanced: `go install`
 
-If you have a reasonable `go` development environment set up, you should be able to install using `go install github.com/segmentio/chamber@latest`. We also support `go get` on go versions `<= 1.17.x`.
+If you have a reasonable `go` development environment set up, you should be able to install using `go install github.com/segmentio/chamber/v2@latest`. We also support `go get` on go versions `<= 1.17.x`.
