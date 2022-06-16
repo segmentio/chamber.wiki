@@ -50,6 +50,6 @@ curl -LOs https://github.com/segmentio/chamber/releases/download/${version}/cham
 brew install chamber
 ```
 
-# Advanced: `go get`
+# Advanced: `go install`
 
-If you have a reasonable `go` development environment set up, you should be able to install using `go get -u github.com/segmentio/chamber`. We support `go get` on all currently stable releases of Go.
+If you have a reasonable `go` development environment set up, you should be able to install using `go install github.com/segmentio/chamber@latest`. We also support `go get` on go versions `<= 1.17.x`.
