@@ -1,3 +1,6 @@
+> [!WARNING]
+> The ideas here are out of date (from 2019) and did not materially impact chamber v3. They are retained for historical purposes only.
+
 # Refactor lib
 - Store.* doesn't really match the usage of the underlying APIs and we end up having to do a lot of contortions to make them fit. One method for speed/low detail/batch and and another for slow/high detail.
 - The distinction between Secret and RawSecret is too subtle and feels like a leaky abstraction.
